@@ -1,0 +1,1653 @@
+{
+  "source": "https://www.rfc-editor.org/rfc-index.xml",
+  "index_used": "rfc-index.xml (local filesystem path omitted; see source URL)",
+  "extracted_at": "2026-12-11T11:58:19+08:00",
+  "scope": "tracked-only",
+  "scope_note": "只保留有卡片的 RFC，以及这些卡片（frontmatter 与索引关系字段）直接引用到的文档；不是全量 RFC 索引。",
+  "index_rfc_count": 9880,
+  "card_docs": [
+    "RFC2119",
+    "RFC6749",
+    "RFC6755",
+    "RFC6819",
+    "RFC7525",
+    "RFC8174",
+    "RFC8252",
+    "RFC8259",
+    "RFC8414",
+    "RFC8446",
+    "RFC8996",
+    "RFC9325",
+    "RFC9700",
+    "RFC9846",
+    "RFC9852",
+    "RFC10015"
+  ],
+  "rfc_count": 116,
+  "entries": {
+    "RFC2119": {
+      "title": "Key words for use in RFCs to Indicate Requirement Levels",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP14"
+      ],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8174"
+      ]
+    },
+    "RFC3261": {
+      "title": "SIP: Session Initiation Protocol",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC2543"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC3265",
+        "RFC3853",
+        "RFC4320",
+        "RFC4916",
+        "RFC5393",
+        "RFC5621",
+        "RFC5626",
+        "RFC5630",
+        "RFC5922",
+        "RFC5954",
+        "RFC6026",
+        "RFC6141",
+        "RFC6665",
+        "RFC6878",
+        "RFC7462",
+        "RFC7463",
+        "RFC8217",
+        "RFC8591",
+        "RFC8760",
+        "RFC8898",
+        "RFC8996"
+      ]
+    },
+    "RFC3329": {
+      "title": "Security Mechanism Agreement for the Session Initiation Protocol (SIP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3436": {
+      "title": "Transport Layer Security over Stream Control Transmission Protocol",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3470": {
+      "title": "Guidelines for the Use of Extensible Markup Language (XML) within IETF Protocols",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP70"
+      ],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3501": {
+      "title": "INTERNET MESSAGE ACCESS PROTOCOL - VERSION 4rev1",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC2060"
+      ],
+      "obsoleted-by": [
+        "RFC9051"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC4466",
+        "RFC4469",
+        "RFC4551",
+        "RFC5032",
+        "RFC5182",
+        "RFC5738",
+        "RFC6186",
+        "RFC6858",
+        "RFC7817",
+        "RFC8314",
+        "RFC8437",
+        "RFC8474",
+        "RFC8996"
+      ]
+    },
+    "RFC3552": {
+      "title": "Guidelines for Writing RFC Text on Security Considerations",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP72"
+      ],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC9416"
+      ]
+    },
+    "RFC3568": {
+      "title": "Known Content Network (CN) Request-Routing Mechanisms",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3656": {
+      "title": "The Mailbox Update (MUPDATE) Distributed Mailbox Database Protocol",
+      "current-status": "EXPERIMENTAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3749": {
+      "title": "Transport Layer Security Protocol Compression Methods",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8447",
+        "RFC8996"
+      ]
+    },
+    "RFC3767": {
+      "title": "Securely Available Credentials Protocol",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3856": {
+      "title": "A Presence Event Package for the Session Initiation Protocol (SIP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3871": {
+      "title": "Operational Security Requirements for Large Internet Service Provider (ISP) IP Network Infrastructure",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3887": {
+      "title": "Message Tracking Query Protocol",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8553",
+        "RFC8996"
+      ]
+    },
+    "RFC3903": {
+      "title": "Session Initiation Protocol (SIP) Extension for Event State Publication",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3943": {
+      "title": "Transport Layer Security (TLS) Protocol Compression Using Lempel-Ziv-Stac (LZS)",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC3983": {
+      "title": "Using the Internet Registry Information Service (IRIS) over the Blocks Extensible Exchange Protocol (BEEP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4097": {
+      "title": "Middlebox Communications (MIDCOM) Protocol Evaluation",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4111": {
+      "title": "Security Framework for Provider-Provisioned Virtual Private Networks (PPVPNs)",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4162": {
+      "title": "Addition of SEED Cipher Suites to Transport Layer Security (TLS)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC10015"
+      ]
+    },
+    "RFC4168": {
+      "title": "The Stream Control Transmission Protocol (SCTP) as a Transport for the Session Initiation Protocol (SIP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4217": {
+      "title": "Securing FTP with TLS",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4235": {
+      "title": "An INVITE-Initiated Dialog Event Package for the Session Initiation Protocol (SIP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC7463",
+        "RFC8996"
+      ]
+    },
+    "RFC4261": {
+      "title": "Common Open Policy Service (COPS) Over Transport Layer Security (TLS)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC2748"
+      ],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4279": {
+      "title": "Pre-Shared Key Ciphersuites for Transport Layer Security (TLS)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC10015"
+      ]
+    },
+    "RFC4346": {
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.1",
+      "current-status": "HISTORIC",
+      "is-also": [],
+      "obsoletes": [
+        "RFC2246"
+      ],
+      "obsoleted-by": [
+        "RFC5246"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC4366",
+        "RFC4680",
+        "RFC4681",
+        "RFC5746",
+        "RFC6176",
+        "RFC7465",
+        "RFC7507",
+        "RFC7919",
+        "RFC10015"
+      ]
+    },
+    "RFC4497": {
+      "title": "Interworking between the Session Initiation Protocol (SIP) and QSIG",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP117"
+      ],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4513": {
+      "title": "Lightweight Directory Access Protocol (LDAP): Authentication Methods and Security Mechanisms",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC2251",
+        "RFC2829",
+        "RFC2830"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4531": {
+      "title": "Lightweight Directory Access Protocol (LDAP) Turn Operation",
+      "current-status": "EXPERIMENTAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4540": {
+      "title": "NEC's Simple Middlebox Configuration (SIMCO) Protocol Version 3.0",
+      "current-status": "EXPERIMENTAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4582": {
+      "title": "The Binary Floor Control Protocol (BFCP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC8855"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4616": {
+      "title": "The PLAIN Simple Authentication and Security Layer (SASL) Mechanism",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC2595"
+      ],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4642": {
+      "title": "Using Transport Layer Security (TLS) with Network News Transfer Protocol (NNTP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8143",
+        "RFC8996"
+      ]
+    },
+    "RFC4680": {
+      "title": "TLS Handshake Message for Supplemental Data",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC4346"
+      ],
+      "updated-by": [
+        "RFC8447",
+        "RFC8996"
+      ]
+    },
+    "RFC4681": {
+      "title": "TLS User Mapping Extension",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC4346"
+      ],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4712": {
+      "title": "Transport Mappings for Real-time Application Quality-of-Service Monitoring (RAQMON) Protocol Data Unit (PDU)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4732": {
+      "title": "Internet Denial-of-Service Considerations",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4743": {
+      "title": "Using NETCONF over the Simple Object Access Protocol (SOAP)",
+      "current-status": "HISTORIC",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4744": {
+      "title": "Using the NETCONF Protocol over the Blocks Extensible Exchange Protocol (BEEP)",
+      "current-status": "HISTORIC",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4785": {
+      "title": "Pre-Shared Key (PSK) Ciphersuites with NULL Encryption for Transport Layer Security (TLS)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC10015"
+      ]
+    },
+    "RFC4791": {
+      "title": "Calendaring Extensions to WebDAV (CalDAV)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC5689",
+        "RFC6638",
+        "RFC6764",
+        "RFC7809",
+        "RFC7953",
+        "RFC8996"
+      ]
+    },
+    "RFC4823": {
+      "title": "FTP Transport for Secure Peer-to-Peer Business Data Interchange over the Internet",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4851": {
+      "title": "The Flexible Authentication via Secure Tunneling Extensible Authentication Protocol Method (EAP-FAST)",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC9427"
+      ]
+    },
+    "RFC4964": {
+      "title": "The P-Answer-State Header Extension to the Session Initiation Protocol for the Open Mobile Alliance Push to Talk over Cellular",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC4975": {
+      "title": "The Message Session Relay Protocol (MSRP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC7977",
+        "RFC8591",
+        "RFC8873",
+        "RFC8996"
+      ]
+    },
+    "RFC4976": {
+      "title": "Relay Extensions for the Message Sessions Relay Protocol (MSRP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC7977",
+        "RFC8553",
+        "RFC8996"
+      ]
+    },
+    "RFC4992": {
+      "title": "XML Pipelining with Chunks for the Internet Registry Information Service",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC3981"
+      ],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5018": {
+      "title": "Connection Establishment in the Binary Floor Control Protocol (BFCP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5019": {
+      "title": "The Lightweight Online Certificate Status Protocol (OCSP) Profile for High-Volume Environments",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC9919"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5023": {
+      "title": "The Atom Publishing Protocol",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5024": {
+      "title": "ODETTE File Transfer Protocol 2.0",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [
+        "RFC2204"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5049": {
+      "title": "Applying Signaling Compression (SigComp) to the Session Initiation Protocol (SIP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC3486"
+      ],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5054": {
+      "title": "Using the Secure Remote Password (SRP) Protocol for TLS Authentication",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5077": {
+      "title": "Transport Layer Security (TLS) Session Resumption without Server-Side State",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC4507"
+      ],
+      "obsoleted-by": [
+        "RFC8446",
+        "RFC9846"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC8447"
+      ]
+    },
+    "RFC5091": {
+      "title": "Identity-Based Cryptography Standard (IBCS) #1: Supersingular Curve Implementations of the BF and BB1 Cryptosystems",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5158": {
+      "title": "6to4 Reverse DNS Delegation Specification",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5216": {
+      "title": "The EAP-TLS Authentication Protocol",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC2716"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC9190",
+        "RFC9965"
+      ]
+    },
+    "RFC5238": {
+      "title": "Datagram Transport Layer Security (DTLS) over the Datagram Congestion Control Protocol (DCCP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5246": {
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.2",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC3268",
+        "RFC4346",
+        "RFC4366"
+      ],
+      "obsoleted-by": [
+        "RFC8446",
+        "RFC9846"
+      ],
+      "updates": [
+        "RFC4492"
+      ],
+      "updated-by": [
+        "RFC5746",
+        "RFC5878",
+        "RFC6176",
+        "RFC7465",
+        "RFC7507",
+        "RFC7568",
+        "RFC7627",
+        "RFC7685",
+        "RFC7905",
+        "RFC7919",
+        "RFC8447",
+        "RFC9155",
+        "RFC10015"
+      ]
+    },
+    "RFC5263": {
+      "title": "Session Initiation Protocol (SIP) Extension for Partial Notification of Presence Information",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5281": {
+      "title": "Extensible Authentication Protocol Tunneled Transport Layer Security Authenticated Protocol Version 0 (EAP-TTLSv0)",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC9427"
+      ]
+    },
+    "RFC5288": {
+      "title": "AES Galois Counter Mode (GCM) Cipher Suites for TLS",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC9325",
+        "RFC10015"
+      ]
+    },
+    "RFC5289": {
+      "title": "TLS Elliptic Curve Cipher Suites with SHA-256/384 and AES Galois Counter Mode (GCM)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC10015"
+      ]
+    },
+    "RFC5364": {
+      "title": "Extensible Markup Language (XML) Format Extension for Representing Copy Control Attributes in Resource Lists",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5415": {
+      "title": "Control And Provisioning of Wireless Access Points (CAPWAP) Protocol Specification",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC5414"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8553",
+        "RFC8996"
+      ]
+    },
+    "RFC5422": {
+      "title": "Dynamic Provisioning Using Flexible Authentication via Secure Tunneling Extensible Authentication Protocol (EAP-FAST)",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5456": {
+      "title": "IAX: Inter-Asterisk eXchange Version 2",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5469": {
+      "title": "DES and IDEA Cipher Suites for Transport Layer Security (TLS)",
+      "current-status": "HISTORIC",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC8996"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC10015"
+      ]
+    },
+    "RFC5487": {
+      "title": "Pre-Shared Key Cipher Suites for TLS with SHA-256/384 and AES Galois Counter Mode",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC10015"
+      ]
+    },
+    "RFC5705": {
+      "title": "Keying Material Exporters for Transport Layer Security (TLS)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8446",
+        "RFC8447",
+        "RFC9846"
+      ]
+    },
+    "RFC5734": {
+      "title": "Extensible Provisioning Protocol (EPP) Transport over TCP",
+      "current-status": "INTERNET STANDARD",
+      "is-also": [
+        "STD69"
+      ],
+      "obsoletes": [
+        "RFC4934"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC5849": {
+      "title": "The OAuth 1.0 Protocol",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC6749"
+      ],
+      "updates": [],
+      "updated-by": []
+    },
+    "RFC5878": {
+      "title": "Transport Layer Security (TLS) Authorization Extensions",
+      "current-status": "EXPERIMENTAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC5246"
+      ],
+      "updated-by": [
+        "RFC8447",
+        "RFC8996"
+      ]
+    },
+    "RFC5932": {
+      "title": "Camellia Cipher Suites for TLS",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC4132"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC10015"
+      ]
+    },
+    "RFC5953": {
+      "title": "Transport Layer Security (TLS) Transport Model for the Simple Network Management Protocol (SNMP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC6353"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC6012": {
+      "title": "Datagram Transport Layer Security (DTLS) Transport Mapping for Syslog",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC9662"
+      ]
+    },
+    "RFC6042": {
+      "title": "Transport Layer Security (TLS) Authorization Using KeyNote",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC6066": {
+      "title": "Transport Layer Security (TLS) Extensions: Extension Definitions",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC4366"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8446",
+        "RFC8449",
+        "RFC9325",
+        "RFC9846"
+      ]
+    },
+    "RFC6083": {
+      "title": "Datagram Transport Layer Security (DTLS) for Stream Control Transmission Protocol (SCTP)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC6084": {
+      "title": "General Internet Signaling Transport (GIST) over Stream Control Transmission Protocol (SCTP) and Datagram Transport Layer Security (DTLS)",
+      "current-status": "EXPERIMENTAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC6176": {
+      "title": "Prohibiting Secure Sockets Layer (SSL) Version 2.0",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC2246",
+        "RFC4346",
+        "RFC5246"
+      ],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC6209": {
+      "title": "Addition of the ARIA Cipher Suites to Transport Layer Security (TLS)",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC10015"
+      ]
+    },
+    "RFC6347": {
+      "title": "Datagram Transport Layer Security Version 1.2",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC4347"
+      ],
+      "obsoleted-by": [
+        "RFC9147"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC7507",
+        "RFC7905",
+        "RFC8996",
+        "RFC9146",
+        "RFC10015"
+      ]
+    },
+    "RFC6353": {
+      "title": "Transport Layer Security (TLS) Transport Model for the Simple Network Management Protocol (SNMP)",
+      "current-status": "INTERNET STANDARD",
+      "is-also": [
+        "STD78"
+      ],
+      "obsoletes": [
+        "RFC5953"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC9456"
+      ]
+    },
+    "RFC6367": {
+      "title": "Addition of the Camellia Cipher Suites to Transport Layer Security (TLS)",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC10015"
+      ]
+    },
+    "RFC6460": {
+      "title": "Suite B Profile for Transport Layer Security (TLS)",
+      "current-status": "HISTORIC",
+      "is-also": [],
+      "obsoletes": [
+        "RFC5430"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC6614": {
+      "title": "Transport Layer Security (TLS) Encryption for RADIUS",
+      "current-status": "EXPERIMENTAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC9765"
+      ]
+    },
+    "RFC6655": {
+      "title": "AES-CCM Cipher Suites for Transport Layer Security (TLS)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC10015"
+      ]
+    },
+    "RFC6739": {
+      "title": "Synchronizing Service Boundaries and <mapping> Elements Based on the Location-to-Service Translation (LoST) Protocol",
+      "current-status": "EXPERIMENTAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC6749": {
+      "title": "The OAuth 2.0 Authorization Framework",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC5849"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8252",
+        "RFC8996",
+        "RFC9700"
+      ]
+    },
+    "RFC6750": {
+      "title": "The OAuth 2.0 Authorization Framework: Bearer Token Usage",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC9700"
+      ]
+    },
+    "RFC6755": {
+      "title": "An IETF URN Sub-Namespace for OAuth",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": []
+    },
+    "RFC6819": {
+      "title": "OAuth 2.0 Threat Model and Security Considerations",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC9700"
+      ]
+    },
+    "RFC6961": {
+      "title": "The Transport Layer Security (TLS) Multiple Certificate Status Request Extension",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC8446",
+        "RFC9846"
+      ],
+      "updates": [],
+      "updated-by": []
+    },
+    "RFC7030": {
+      "title": "Enrollment over Secure Transport",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8951",
+        "RFC8996",
+        "RFC9908"
+      ]
+    },
+    "RFC7159": {
+      "title": "The JavaScript Object Notation (JSON) Data Interchange Format",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC4627",
+        "RFC7158"
+      ],
+      "obsoleted-by": [
+        "RFC8259"
+      ],
+      "updates": [],
+      "updated-by": []
+    },
+    "RFC7465": {
+      "title": "Prohibiting RC4 Cipher Suites",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC2246",
+        "RFC4346",
+        "RFC5246"
+      ],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC7507": {
+      "title": "TLS Fallback Signaling Cipher Suite Value (SCSV) for Preventing Protocol Downgrade Attacks",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC8996"
+      ],
+      "updates": [
+        "RFC2246",
+        "RFC4346",
+        "RFC4347",
+        "RFC5246",
+        "RFC6347"
+      ],
+      "updated-by": []
+    },
+    "RFC7525": {
+      "title": "Recommendations for Secure Use of Transport Layer Security (TLS) and Datagram Transport Layer Security (DTLS)",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC9325"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC7562": {
+      "title": "Transport Layer Security (TLS) Authorization Using Digital Transmission Content Protection (DTCP) Certificates",
+      "current-status": "INFORMATIONAL",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC7568": {
+      "title": "Deprecating Secure Sockets Layer Version 3.0",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC5246"
+      ],
+      "updated-by": [
+        "RFC8996"
+      ]
+    },
+    "RFC7627": {
+      "title": "Transport Layer Security (TLS) Session Hash and Extended Master Secret Extension",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [
+        "RFC9846"
+      ],
+      "updates": [
+        "RFC5246"
+      ],
+      "updated-by": []
+    },
+    "RFC7905": {
+      "title": "ChaCha20-Poly1305 Cipher Suites for Transport Layer Security (TLS)",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC5246",
+        "RFC6347"
+      ],
+      "updated-by": [
+        "RFC10015"
+      ]
+    },
+    "RFC8174": {
+      "title": "Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP14"
+      ],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC2119"
+      ],
+      "updated-by": []
+    },
+    "RFC8252": {
+      "title": "OAuth 2.0 for Native Apps",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP212"
+      ],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC6749"
+      ],
+      "updated-by": []
+    },
+    "RFC8259": {
+      "title": "The JavaScript Object Notation (JSON) Data Interchange Format",
+      "current-status": "INTERNET STANDARD",
+      "is-also": [
+        "STD90"
+      ],
+      "obsoletes": [
+        "RFC7159"
+      ],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": []
+    },
+    "RFC8261": {
+      "title": "Datagram Transport Layer Security (DTLS) Encapsulation of SCTP Packets",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": [
+        "RFC8899",
+        "RFC8996"
+      ]
+    },
+    "RFC8414": {
+      "title": "OAuth 2.0 Authorization Server Metadata",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [],
+      "updated-by": []
+    },
+    "RFC8422": {
+      "title": "Elliptic Curve Cryptography (ECC) Cipher Suites for Transport Layer Security (TLS) Versions 1.2 and Earlier",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC4492"
+      ],
+      "obsoleted-by": [
+        "RFC9846"
+      ],
+      "updates": [],
+      "updated-by": [
+        "RFC8996",
+        "RFC10015"
+      ]
+    },
+    "RFC8446": {
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC5077",
+        "RFC5246",
+        "RFC6961"
+      ],
+      "obsoleted-by": [
+        "RFC9846"
+      ],
+      "updates": [
+        "RFC5705",
+        "RFC6066"
+      ],
+      "updated-by": []
+    },
+    "RFC8996": {
+      "title": "Deprecating TLS 1.0 and TLS 1.1",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP195"
+      ],
+      "obsoletes": [
+        "RFC5469",
+        "RFC7507"
+      ],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC3261",
+        "RFC3329",
+        "RFC3436",
+        "RFC3470",
+        "RFC3501",
+        "RFC3552",
+        "RFC3568",
+        "RFC3656",
+        "RFC3749",
+        "RFC3767",
+        "RFC3856",
+        "RFC3871",
+        "RFC3887",
+        "RFC3903",
+        "RFC3943",
+        "RFC3983",
+        "RFC4097",
+        "RFC4111",
+        "RFC4162",
+        "RFC4168",
+        "RFC4217",
+        "RFC4235",
+        "RFC4261",
+        "RFC4279",
+        "RFC4497",
+        "RFC4513",
+        "RFC4531",
+        "RFC4540",
+        "RFC4582",
+        "RFC4616",
+        "RFC4642",
+        "RFC4680",
+        "RFC4681",
+        "RFC4712",
+        "RFC4732",
+        "RFC4743",
+        "RFC4744",
+        "RFC4785",
+        "RFC4791",
+        "RFC4823",
+        "RFC4851",
+        "RFC4964",
+        "RFC4975",
+        "RFC4976",
+        "RFC4992",
+        "RFC5018",
+        "RFC5019",
+        "RFC5023",
+        "RFC5024",
+        "RFC5049",
+        "RFC5054",
+        "RFC5091",
+        "RFC5158",
+        "RFC5216",
+        "RFC5238",
+        "RFC5263",
+        "RFC5281",
+        "RFC5364",
+        "RFC5415",
+        "RFC5422",
+        "RFC5456",
+        "RFC5734",
+        "RFC5878",
+        "RFC5953",
+        "RFC6012",
+        "RFC6042",
+        "RFC6083",
+        "RFC6084",
+        "RFC6176",
+        "RFC6347",
+        "RFC6353",
+        "RFC6367",
+        "RFC6460",
+        "RFC6614",
+        "RFC6739",
+        "RFC6749",
+        "RFC6750",
+        "RFC7030",
+        "RFC7465",
+        "RFC7525",
+        "RFC7562",
+        "RFC7568",
+        "RFC8261",
+        "RFC8422"
+      ],
+      "updated-by": []
+    },
+    "RFC9325": {
+      "title": "Recommendations for Secure Use of Transport Layer Security (TLS) and Datagram Transport Layer Security (DTLS)",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP195"
+      ],
+      "obsoletes": [
+        "RFC7525"
+      ],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC5288",
+        "RFC6066"
+      ],
+      "updated-by": [
+        "RFC9852",
+        "RFC10015"
+      ]
+    },
+    "RFC9700": {
+      "title": "Best Current Practice for OAuth 2.0 Security",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP240"
+      ],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC6749",
+        "RFC6750",
+        "RFC6819"
+      ],
+      "updated-by": []
+    },
+    "RFC9846": {
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [
+        "RFC5077",
+        "RFC5246",
+        "RFC6961",
+        "RFC7627",
+        "RFC8422",
+        "RFC8446"
+      ],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC5705",
+        "RFC6066"
+      ],
+      "updated-by": []
+    },
+    "RFC9852": {
+      "title": "New Protocols Using TLS Must Require TLS 1.3",
+      "current-status": "BEST CURRENT PRACTICE",
+      "is-also": [
+        "BCP195"
+      ],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC9325"
+      ],
+      "updated-by": []
+    },
+    "RFC10015": {
+      "title": "Deprecating Obsolete Key Exchange Methods in TLS 1.2 and DTLS 1.2",
+      "current-status": "PROPOSED STANDARD",
+      "is-also": [],
+      "obsoletes": [],
+      "obsoleted-by": [],
+      "updates": [
+        "RFC4162",
+        "RFC4279",
+        "RFC4346",
+        "RFC4785",
+        "RFC5246",
+        "RFC5288",
+        "RFC5289",
+        "RFC5469",
+        "RFC5487",
+        "RFC5932",
+        "RFC6209",
+        "RFC6347",
+        "RFC6367",
+        "RFC6655",
+        "RFC7905",
+        "RFC8422",
+        "RFC9325"
+      ],
+      "updated-by": []
+    }
+  }
+}

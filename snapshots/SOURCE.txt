@@ -1,0 +1,5 @@
+rfc-relations.json 是**跟踪集合**关系快照（scope: tracked-only），不是全量 RFC 索引。
+范围：有卡片的 RFC + 这些卡片在 frontmatter 与官方索引关系字段中直接引用到的文档。
+来源：RFC Editor 官方索引 https://www.rfc-editor.org/rfc-index.xml
+重建：python3 scripts/check_updates.py --index <rfc-index.xml> --write-snapshot（只写跟踪集合）。
+本仓库不附带 RFC 全文，也不保存 rfc-index.xml 原文件。
