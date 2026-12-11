@@ -1,6 +1,6 @@
 # standards-skill
 
-> **状态**：公开草稿（许可证仍待定）。  
+> **状态**：公开草稿。许可证为 MIT。  
 > **用途**：给 AI Agent 用的轻量「标准体系」索引与评估技能——做**目录 + 短卡片**，不附 RFC 全文。
 
 ## 这是什么
@@ -40,7 +40,7 @@
 | `scripts/weekly_check.sh` | 定期检查入口（建议每周运行一次；不安装计划任务） |
 | `snapshots/rfc-relations.json` | 关系快照，**只含跟踪集合**（卡片 + 关系字段直接引用的文档） |
 | `checks/regression-questions.md` | 固定检查题 |
-| `NOTICE.md` | IETF 文本再分发说明与许可证待定 |
+| `NOTICE.md` | IETF 文本再分发说明；本仓库原创内容使用 MIT |
 
 ## 卡片怎么读
 
@@ -92,7 +92,7 @@ python3 scripts/check_updates.py --index <rfc-index.xml> --write-snapshot
 
 ## 许可证
 
-**待定（未选定）**。见 `NOTICE.md`。开源前须再核对 IETF Trust Legal Provisions，并为人写的卡片与脚本分别选定许可证。
+本仓库中由维护者撰写的脚本、模板和卡片正文使用 [MIT](LICENSE)。从 RFC Editor 索引摘录的机器元数据，以及 RFC 本身，仍受 IETF Trust 的条款约束，MIT 不能替代那些条款。见 `NOTICE.md`。
 
 ## 首批范围
 
